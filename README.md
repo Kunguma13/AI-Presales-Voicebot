@@ -155,3 +155,15 @@ Some improvements that can be considered in future versions include:
 Working on this project provided an opportunity to understand how different AI technologies can be combined to build a voice-based application. It brings together real-time communication, speech recognition, language models and speech synthesis to create a conversational presales assistant.
 
 The project focuses on reducing manual effort during initial customer interactions and making the lead qualification process easier through multilingual voice conversations.
+
+## 🎥 Project Demo
+
+Watch the AI Presales Voicebot demonstration:
+
+[**Watch / Download Demo Video**](demo/AI_Presales_voicebot_demo.mp4)
+
+The demo showcases:
+- AI-powered presales conversation.
+- Voice-based customer interaction.
+- English, Hindi, and Tamil language support.
+- Conversation logging and structured JSON storage.
